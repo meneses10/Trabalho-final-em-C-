@@ -4,7 +4,8 @@
 #include <time.h>
 #include <ctype.h>
 #include <locale.h>
-
+//alteracao 
+//segunda alteracao 
 typedef struct {
     char palavra[30];
     char dica[100];        
