@@ -6,6 +6,7 @@
 #include <locale.h>
 //alteracao 
 //segunda alteracao 
+//Olá, mundo
 typedef struct {
     char palavra[30];
     char dica[100];        
